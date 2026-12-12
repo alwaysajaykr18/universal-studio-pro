@@ -58,7 +58,7 @@ from size_tools import (
     universal_increase_size_to_file,
 )
 
-app = FastAPI(title="PDF Studio Pro Universal API", version="2.0.0")
+app = FastAPI(title="Universal Studio Pro API", version="2.0.0")
 
 app.add_middleware(
     CORSMiddleware,
@@ -80,7 +80,7 @@ def _remove_file(path: str) -> None:
 
 @app.get("/api/health")
 def health():
-    return {"status": "ok", "service": "PDF Studio Pro Universal"}
+    return {"status": "ok", "service": "Universal Studio Pro"}
 
 
 # ==================== PDF INSPECT / UNLOCK / PROTECT / RENDER ====================

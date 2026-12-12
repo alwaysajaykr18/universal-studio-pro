@@ -76,7 +76,7 @@ export default function App() {
               <Sparkles className="h-5 w-5 text-white" />
             </div>
             <div>
-              <h1 className="text-lg font-extrabold tracking-tight text-white">PDF Studio Pro</h1>
+              <h1 className="text-lg font-extrabold tracking-tight text-white">Universal Studio Pro</h1>
               <p className="text-[11px] text-slate-400">
                 Universal Editor (PDF, Images, Word, PPT, Excel) · Any↔Any Converter · KB/MB/GB Resizer
               </p>

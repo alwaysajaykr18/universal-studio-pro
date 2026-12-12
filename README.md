@@ -1,4 +1,4 @@
-# PDF Studio Pro
+# Universal Studio Pro
 
 All-in-one Universal Editor, Converter, Size Resizer (KB ↔ MB ↔ GB), Merge/Split/Lock tool, and Firebase Cloud Storage Vault built with **FastAPI (Python 3.13)** and **React + Vite + Tailwind**.
 
@@ -14,7 +14,7 @@ All-in-one Universal Editor, Converter, Size Resizer (KB ↔ MB ↔ GB), Merge/S
 
 ## Deploy Free on Render (No Credit Card Required)
 1. Push this folder to a GitHub repository.
-2. Go to [Render Dashboard](https://dashboard.render.com/) → **New + → Blueprint** (or **Web Service**), connect your GitHub repo (`render.yaml` & `Dockerfile` are auto-detected).
+2. Go to [Render Dashboard](https://dashboard.render.com/) → **New + → Blueprint** (or **Web Service**), connect your GitHub repo (`render.yaml` & `Dockerfile` are auto-detected, service name `universal-studio-pro`).
 3. Select **Free** plan (`$0/month`, 750 hours/month, no credit card).
 4. *(Optional)* To enable **Firebase Storage**:
    - In Firebase Console → **Storage** → get your bucket name (e.g., `your-app.firebasestorage.app`).

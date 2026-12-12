@@ -47,7 +47,7 @@ def upload_to_firebase(file_bytes: bytes, filename: str, content_type: str = "ap
             "Firebase Storage is not configured. Set FIREBASE_STORAGE_BUCKET and FIREBASE_CREDENTIALS_JSON environment variables."
         )
     safe_name = os.path.basename(filename or "file.bin").replace(" ", "_")
-    blob_name = f"pdf-studio-pro/{uuid.uuid4().hex[:12]}_{safe_name}"
+    blob_name = f"universal-studio-pro/{uuid.uuid4().hex[:12]}_{safe_name}"
     blob = bucket.blob(blob_name)
     blob.upload_from_string(file_bytes, content_type=content_type)
     url = blob.generate_signed_url(version="v4", expiration=timedelta(days=7), method="GET")
@@ -64,7 +64,7 @@ def list_firebase_files(limit: int = 50) -> List[Dict[str, Any]]:
     bucket = _get_bucket()
     if bucket is None:
         return []
-    blobs = bucket.list_blobs(prefix="pdf-studio-pro/", max_results=limit)
+    blobs = bucket.list_blobs(prefix="universal-studio-pro/", max_results=limit)
     items: List[Dict[str, Any]] = []
     for b in blobs:
         if b.name.endswith("/"):
@@ -87,7 +87,7 @@ def delete_firebase_file(blob_name: str) -> bool:
     bucket = _get_bucket()
     if bucket is None:
         raise RuntimeError("Firebase Storage is not configured.")
-    if not blob_name.startswith("pdf-studio-pro/"):
+    if not blob_name.startswith("universal-studio-pro/"):
         raise ValueError("Invalid blob path.")
     blob = bucket.blob(blob_name)
     if blob.exists():
