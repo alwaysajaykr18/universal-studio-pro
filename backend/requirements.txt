@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pymupdf
+pikepdf
+pypdf
+pillow
+python-docx
+python-pptx
+openpyxl
+reportlab
+markdown
+pyzipper
+firebase-admin
