@@ -772,6 +772,11 @@ def sitemap_xml(request: Request):
     return Response(content=xml, media_type="application/xml")
 
 
+@app.get("/google2d21914d3624ef26.html", response_class=PlainTextResponse)
+def google_site_verification():
+    return "google-site-verification: google2d21914d3624ef26.html"
+
+
 # Serve built frontend static files if available
 FRONTEND_DIST = Path(__file__).resolve().parent.parent / "frontend" / "dist"
 if FRONTEND_DIST.exists():
